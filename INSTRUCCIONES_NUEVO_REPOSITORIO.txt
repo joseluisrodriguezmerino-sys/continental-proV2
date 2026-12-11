@@ -1,0 +1,14 @@
+CONTINENTAL PRO 1.1 — CREAR UN REPOSITORIO NUEVO
+
+IMPORTANTE: esta entrega es independiente. No borres, reemplaces ni cambies archivos del repositorio antiguo `continental-pro`.
+
+1) Entra en https://github.com/new
+2) Crea un repositorio llamado: continental-pro-v2
+3) Elige Public o Private según prefieras. Si es Public, el código fuente será visible para cualquiera; no incluyas contraseñas ni claves en los archivos.
+4) Extrae este ZIP en el ordenador.
+5) Sube TODO el contenido extraído a la raíz del repositorio nuevo, incluidas las carpetas ocultas `.github` y `.github/workflows`.
+6) Pulsa Commit changes.
+7) Abre Actions en el repositorio nuevo. El flujo Build Continental Pro deberá comenzar.
+8) Cuando la ejecución finalice con éxito, descarga el artefacto ContinentalPro-APK y extrae app-debug.apk.
+
+Este ZIP contiene el proyecto fuente y el flujo de compilación; no contiene un APK ya compilado.

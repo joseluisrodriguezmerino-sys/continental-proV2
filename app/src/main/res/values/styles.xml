@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Continental Pro</string>
+    <color name="ic_launcher_background">#0D3E2C</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#123d32</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#123d32</item>
+        <item name="android:navigationBarColor">#123d32</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">#f6f4ee</item>
+    </style>
+</resources>
